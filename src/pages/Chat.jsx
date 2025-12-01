@@ -101,7 +101,7 @@ const Chat = () => {
           </div>
         </form>
       </section>
-    </div>
+    </div>  
   );
 };
 

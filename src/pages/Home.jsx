@@ -18,17 +18,16 @@ const UploadTypeButton = ({ label, value, active, onClick, description }) => {
   );
 };
 
-const Home = () => {
+const Home = () => {  
   const [uploadType, setUploadType] = useState("projectFiles");
 
   const handleFileSubmit = (e) => {
     e.preventDefault();
     const files = e.target.files?.files;
     console.log("File upload submit:", uploadType, files);
-    alert("This is just UI. Backend can handle file upload here.");
   };
 
-  const handleLinkSubmit = (e) => {
+  const handleLinkSubmit = (e) => { 
     e.preventDefault();
     const link = e.target.link.value;
     console.log("Link submitted:", link);

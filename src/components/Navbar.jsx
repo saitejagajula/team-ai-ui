@@ -40,14 +40,14 @@ const Navbar = () => {
         </nav>
 
         {/* Right side */}
-        {/* <div className="flex items-center gap-2">
+        {<div className="flex items-center gap-2">
           <span className="hidden sm:inline text-xs text-slate-400">
             Signed in as
           </span>
           <div className="h-8 w-8 rounded-full bg-slate-800 flex items-center justify-center text-xs font-semibold text-sky-300 border border-slate-600">
             ST
           </div>
-        </div> */}
+        </div> }
       </div>
     </header>
   );
